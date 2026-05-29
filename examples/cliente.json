@@ -1,0 +1,6 @@
+{
+  "cliente_nome": "João Silva",
+  "cliente_email": "joao.silva@example.com",
+  "tipo_solicitacao": "Atualização cadastral",
+  "valor_patrimonio": 250000
+}
